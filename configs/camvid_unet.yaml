@@ -1,0 +1,23 @@
+data:
+  root_dir: data/camvid
+  image_size: [256, 256]
+
+model:
+  base_channels: 64
+
+train:
+  seed: 42
+  epochs: 20
+  batch_size: 4
+  learning_rate: 0.0001
+  weight_decay: 0.0001
+  num_workers: 0
+
+eval:
+  batch_size: 4
+
+paths:
+  checkpoint_dir: checkpoints
+  figure_dir: outputs/figures
+  prediction_dir: outputs/predictions
+  log_dir: outputs/logs

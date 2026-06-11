@@ -1,0 +1,33 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Dataset
+data/camvid/
+
+# Model checkpoints
+checkpoints/
+*.pth
+
+# Runtime outputs
+outputs/logs/
+outputs/figures/
+outputs/predictions/
+
+# Experiment backup results
+results_expA_lr001_bs4/
+results_expB_lr0005_bs4/
+results_expC_lr0001_bs4/
+
+# Logs and system files
+*.log
+.DS_Store
+.vscode/
